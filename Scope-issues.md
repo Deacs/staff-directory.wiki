@@ -12,3 +12,4 @@
 - On page reload, the newly added user record is listed
 - I cannot find the relevant ``members`` array to push the new member to so it dynamically updates the listing
 - This funcionality **WAS** working prior to the abstraction out to components which suggests that this is a scope issue
+http://012.vuejs.org/guide/best-practices.html#Component_Scope
