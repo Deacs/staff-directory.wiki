@@ -1,0 +1,14 @@
+- **/departments/enginnering** route is called
+- Blade view is rendered : ``department/home``
+- ``member listing`` component called
+- ``member listing`` sets ``members`` to an empty array
+- ``fetchMembers`` method is called which populates the ``members`` array via an ajax call to ``/api/departments/engineering/team`` where ``engineering`` is the department currently being called
+- The template within the component renders the members using ``v-repeat="member: members``
+- All exisiting members are correctly rendered
+- If the current user has sufficient permissions, an **Add New Member** button is shown which shows a form to add a new member on click
+- The form can be filled in and submitted
+- The data is successfully saved to the DB
+- The expected behaviour is for the new user row to appended to the exisiting listing. **This is not happening**
+- On page reload, the newly added user record is listed
+- I cannot find the relevant ``members`` array to push the new member to so it dynamically updates the listing
+- This funcionality **WAS** working prior to the abstraction out to components which suggests that this is a scope issue
